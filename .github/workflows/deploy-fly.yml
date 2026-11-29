@@ -1,6 +1,9 @@
-name: Manual Deploy to Fly.io
+name: Deploy to Fly.io on Main Push
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
