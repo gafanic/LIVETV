@@ -90,14 +90,14 @@ const channels = loadChannels();
 
 const manifest = {
   id: "org.livetv.stremio",
-  version: "1.0.4",
+  version: "1.0.5",
   name: "Live TV Sport Italia",
   description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
   resources: ["catalog", "stream"],
-  types: ["tv"],
+  types: ["live_tv"],
   catalogs: [
     {
-      type: "tv",
+      type: "live_tv",
       id: "livetv-catalog",
       name: "Live TV Sport Italia"
     }
@@ -108,11 +108,11 @@ const manifest = {
 const builder = new addonBuilder(manifest);
 
 builder.defineCatalogHandler(async ({ type, id }) => {
-  if (type === "tv" && id === "livetv-catalog") {
+  if (type === "live_tv" && id === "livetv-catalog") {
     return {
       metas: channels.map((ch) => ({
         id: ch.id,
-        type: "tv",
+        type: "live_tv",
         name: ch.name,
         poster: ch.logo || "https://via.placeholder.com/300x450.png?text=TV",
         posterShape: "square",
@@ -124,7 +124,7 @@ builder.defineCatalogHandler(async ({ type, id }) => {
 });
 
 builder.defineStreamHandler(async ({ type, id }) => {
-  if (type === "tv" && id.startsWith("m3u:")) {
+  if (type === "live_tv" && id.startsWith("m3u:")) {
     const found = channels.find((ch) => ch.id === id);
     if (found) {
       return {
@@ -138,6 +138,10 @@ builder.defineStreamHandler(async ({ type, id }) => {
     }
   }
   return { streams: [] };
+});
+
+const port = process.env.PORT || 8080;
+serveHTTP(builder.getInterface(), { port });
 });
 
 const port = process.env.PORT || 8080;
