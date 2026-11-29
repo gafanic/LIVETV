@@ -21,8 +21,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%203%20FHD%20CA&code=&user=
 https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%205%20FHD%20CA&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sports.NFL.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cleveland_Browns_vs_Las_Vegas_Raiders.png",[NFL] 2026-11-29 18:00 - NFL - Cleveland Browns vs Las Vegas Raiders (Sky Sports NFL FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20NFL%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cleveland_Browns_vs_Las_Vegas_Raiders.png",[NFL] 2026-11-29 18:00 - NFL - Cleveland Browns vs Las Vegas Raiders (Sky Sports Main Event FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cleveland_Browns_vs_Las_Vegas_Raiders.png",[NFL] 2026-11-29 18:00 - NFL - Cleveland Browns vs Las Vegas Raiders (Sky Sports Main Event HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="beIN.SPORTS.2.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cleveland_Browns_vs_Las_Vegas_Raiders.png",[NFL] 2026-11-29 18:00 - NFL - Cleveland Browns vs Las Vegas Raiders (beIN SPORTS 2 FR FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="ESPN.2.Primera.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cleveland_Browns_vs_Las_Vegas_Raiders.png",[NFL] 2026-11-29 18:00 - NFL - Cleveland Browns vs Las Vegas Raiders (ESPN 2 Primera FHD ARG)
@@ -45,26 +45,30 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%203%20FHD%20CA&code=&user=
 https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TSN.4.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Miami_Dolphins_vs_New_York_Jets.png",[NFL] 2026-11-29 18:00 - NFL - Miami Dolphins vs New York Jets (TSN 4 FHD CA)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%204%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="FOX.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Miami_Dolphins_vs_New_York_Jets.png",[NFL] 2026-11-29 18:00 - NFL - Miami Dolphins vs New York Jets (FOX US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%20US&code=us&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="FOX.5.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Miami_Dolphins_vs_New_York_Jets.png",[NFL] 2026-11-29 18:00 - NFL - Miami Dolphins vs New York Jets (FOX 5 New York)
 https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%205%20New%20York&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Miami_Dolphins_vs_New_York_Jets.png",[NFL] 2026-11-29 18:00 - NFL - Miami Dolphins vs New York Jets (Sky Sports+ FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sports.NFL.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Atlanta_Falcons.png",[NFL] 2026-11-29 18:00 - NFL - Minnesota Vikings vs Atlanta Falcons (Sky Sports NFL FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20NFL%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Atlanta_Falcons.png",[NFL] 2026-11-29 18:00 - NFL - Minnesota Vikings vs Atlanta Falcons (Sky Sports Main Event FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Atlanta_Falcons.png",[NFL] 2026-11-29 18:00 - NFL - Minnesota Vikings vs Atlanta Falcons (Sky Sports Main Event HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="ESPN.2.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Atlanta_Falcons.png",[NFL] 2026-11-29 18:00 - NFL - Minnesota Vikings vs Atlanta Falcons (ESPN 2 HD BR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20BR&code=br&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sport.5.Live.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Houston_Texans_vs_Baltimore_Ravens.png",[NFL] 2026-11-29 18:00 - NFL - Houston Texans vs Baltimore Ravens (Sport 5 Live HD IL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20Live%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="FOX.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Francisco_49ers_vs_Seattle_Seahawks.png",[NFL] 2026-11-29 21:25 - NFL - San Francisco 49ers vs Seattle Seahawks (FOX US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%20US&code=us&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="FOX.5.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Francisco_49ers_vs_Seattle_Seahawks.png",[NFL] 2026-11-29 21:25 - NFL - San Francisco 49ers vs Seattle Seahawks (FOX 5 New York)
 https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%205%20New%20York&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="RDS.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Francisco_49ers_vs_Seattle_Seahawks.png",[NFL] 2026-11-29 21:25 - NFL - San Francisco 49ers vs Seattle Seahawks (RDS CA)
 https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20CA&code=ca&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Channel.5.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Francisco_49ers_vs_Seattle_Seahawks.png",[NFL] 2026-11-29 21:25 - NFL - San Francisco 49ers vs Seattle Seahawks (Channel 5 FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Channel%205%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Francisco_49ers_vs_Seattle_Seahawks.png",[NFL] 2026-11-29 21:25 - NFL - San Francisco 49ers vs Seattle Seahawks (Sky Sports Main Event FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Francisco_49ers_vs_Seattle_Seahawks.png",[NFL] 2026-11-29 21:25 - NFL - San Francisco 49ers vs Seattle Seahawks (Sky Sports Main Event HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="RTL.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Francisco_49ers_vs_Seattle_Seahawks.png",[NFL] 2026-11-29 21:25 - NFL - San Francisco 49ers vs Seattle Seahawks (RTL FHD DE)
 https://cdnlivetv.tv/api/v1/channels/player/?name=RTL%20FHD%20DE&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="beIN.SPORTS.1.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Francisco_49ers_vs_Seattle_Seahawks.png",[NFL] 2026-11-29 21:25 - NFL - San Francisco 49ers vs Seattle Seahawks (beIN SPORTS 1 FR FHD)
@@ -81,8 +85,6 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20Live%20HD%20IL&cod
 https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%203%20FHD%20CA&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Los_Angeles_Chargers_vs_New_England_Patriots.png",[NFL] 2026-11-30 01:20 - NFL - Los Angeles Chargers vs New England Patriots (TSN 1 FHD CA)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NCAAF.054:.Sacramento.State.vs.Hawaii.@.Nov.28.11:00.PM" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hawaii_vs_Sacramento_State.png",[NCAA] 2026-11-29 04:00 - NCAA Division 1 Football - Hawaii vs Sacramento State (NCAAF 054: Sacramento State vs Hawaii @ Nov 28 11:00 PM)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NCAAF%20054%3A%20Sacramento%20State%20vs%20Hawaii%20%40%20Nov%2028%2011%3A00%20PM&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Golf.Channel.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-03 00:00 - PGA Tour -  vs  (Golf Channel HD US)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Golf%20Channel%20HD%20US&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sports.Golf.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-03 00:00 - PGA Tour -  vs  (Sky Sports Golf HD UK)
