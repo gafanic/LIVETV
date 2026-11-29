@@ -1,0 +1,19 @@
+name: Manual Deploy to Fly.io
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup flyctl
+        uses: superfly/flyctl-actions/setup-flyctl@master
+
+      - name: Deploy app live-tv
+        run: flyctl deploy --ha=false -a live-tv
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
