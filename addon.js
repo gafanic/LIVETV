@@ -90,7 +90,7 @@ const channels = loadChannels();
 
 const manifest = {
   id: "org.livetv.stremio",
-  version: "1.0.5",
+  version: "1.0.6",
   name: "Live TV Sport Italia",
   description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
   resources: ["catalog", "stream"],
@@ -138,10 +138,6 @@ builder.defineStreamHandler(async ({ type, id }) => {
     }
   }
   return { streams: [] };
-});
-
-const port = process.env.PORT || 8080;
-serveHTTP(builder.getInterface(), { port });
 });
 
 const port = process.env.PORT || 8080;
