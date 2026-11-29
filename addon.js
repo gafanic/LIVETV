@@ -1,27 +1,10 @@
-const fs = require("fs");
-const path = require("path");
-const { addonBuilder, serveHTTP } = require("stremio-addon-sdk");
-const parser = require("iptv-playlist-parser");
-
-const M3U_FILE = process.env.M3U_FILE || "world.m3u";
-const PROXY_URL = (process.env.PROXY_URL || "https://nekbestia-proxy-gafan.fly.dev").replace(/\/+$/, "");
-
-function buildProxyStreamUrl(streamUrl) {
-  if (!PROXY_URL) return streamUrl;
-  return `${PROXY_URL}/proxy/stream?url=${encodeURIComponent(streamUrl)}`;
-}
-
-function makeId(url, index) {
-  return "m3u:" + Buffer.from(`${index}:${url}`).toString("base64url").slice(0, 32);
-}
-
 function isItalianSport(item) {
   const group = (item.group && item.group.title ? item.group.title : "").toLowerCase().trim();
   const name = (item.name || "").toLowerCase().trim();
   const raw = (item.raw || "").toLowerCase();
   const fullText = `${group} ${name}`;
 
-  // Se il gruppo indica chiaramente un altro paese e non contiene "italia"/"it", scartalo subito
+  // Se il gruppo indica chiaramente un altro paese e non contiene tag italiani, scartalo
   const foreignGroups = [
     "germany", "deutschland", "de",
     "uk", "united kingdom", "gb",
@@ -42,15 +25,24 @@ function isItalianSport(item) {
   const hasExplicitItalianTag =
     /\b(it|ita|italia|italy|italian)\b/.test(group) ||
     /^(it|ita|italia|italy)\b/.test(name) ||
+    /\b(it|ita|italia|italy)\b/.test(name) ||
     raw.includes('tvg-country="it"') ||
     raw.includes('tvg-country="italy"') ||
     raw.includes('tvg-language="it"') ||
     raw.includes('tvg-language="italian"') ||
-    /\b(zona dazn|dazn it|dazn italia)\b/.test(fullText);
+    /\b(zona dazn|dazn it|dazn italia|dazn [0-9]+)\b/.test(fullText);
 
-  const isForeignGroup = foreignGroups.some((fg) => group === fg || group.startsWith(`${fg} `) || group.endsWith(` ${fg}`));
+  const isForeignGroup = foreignGroups.some(
+    (fg) => group === fg || group.startsWith(`${fg} `) || group.endsWith(` ${fg}`)
+  );
   if (isForeignGroup && !hasExplicitItalianTag) {
     return false;
+  }
+
+  // DAZN in Italia: se non è in un gruppo esplicitamente estero, includilo
+  const isDazn = /\bdazn\b/.test(fullText);
+  if (isDazn && !isForeignGroup) {
+    return true;
   }
 
   // Canali/brand chiaramente italiani in ambito sportivo
@@ -68,77 +60,3 @@ function isItalianSport(item) {
 
   return isItalian && isSport;
 }
-
-function loadChannels() {
-  const filePath = path.join(__dirname, M3U_FILE);
-  const text = fs.readFileSync(filePath, "utf8");
-  const parsed = parser.parse(text);
-
-  return (parsed.items || [])
-    .filter((item) => item.url && item.name)
-    .filter((item) => isItalianSport(item))
-    .map((item, idx) => ({
-      id: makeId(item.url, idx),
-      name: item.name.trim(),
-      url: item.url.trim(),
-      logo: item.tvg && item.tvg.logo ? item.tvg.logo.trim() : null,
-      group: item.group && item.group.title ? item.group.title.trim() : "Sport Italia"
-    }));
-}
-
-const channels = loadChannels();
-
-const manifest = {
-  id: "org.livetv.stremio",
-  version: "1.0.7",
-  name: "Live TV Sport Italia",
-  description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
-  resources: ["catalog", "stream"],
-  types: ["tv"],
-  catalogs: [
-    {
-      type: "tv",
-      id: "livetv-catalog",
-      name: "Live TV Sport Italia"
-    }
-  ],
-  idPrefixes: ["m3u:"]
-};
-
-const builder = new addonBuilder(manifest);
-
-builder.defineCatalogHandler(async ({ type, id }) => {
-  if (type === "tv" && id === "livetv-catalog") {
-    return {
-      metas: channels.map((ch) => ({
-        id: ch.id,
-        type: "tv",
-        name: ch.name,
-        poster: ch.logo || "https://via.placeholder.com/300x450.png?text=TV",
-        posterShape: "square",
-        genres: [ch.group]
-      }))
-    };
-  }
-  return { metas: [] };
-});
-
-builder.defineStreamHandler(async ({ type, id }) => {
-  if (type === "tv" && id.startsWith("m3u:")) {
-    const found = channels.find((ch) => ch.id === id);
-    if (found) {
-      return {
-        streams: [
-          {
-            title: found.name,
-            url: buildProxyStreamUrl(found.url)
-          }
-        ]
-      };
-    }
-  }
-  return { streams: [] };
-});
-
-const port = process.env.PORT || 8080;
-serveHTTP(builder.getInterface(), { port });
