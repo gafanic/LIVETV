@@ -91,7 +91,6 @@ function loadChannels() {
 }
 
 const channels = loadChannels();
-console.log(`Canali sportivi italiani caricati: ${channels.length}`);
 
 function buildMetaObject(ch) {
   const meta = {
@@ -110,7 +109,7 @@ function buildMetaObject(ch) {
 
 const manifest = {
   id: "org.livetv.stremio",
-  version: "1.2.1",
+  version: "1.2.2",
   name: "Live TV Sport Italia",
   description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
   resources: ["catalog", "meta", "stream"],
@@ -129,15 +128,12 @@ const builder = new addonBuilder(manifest);
 
 builder.defineCatalogHandler(async ({ type, id }) => {
   if (type === "tv" && id === "livetv-catalog") {
-    return {
-      metas: channels.map(buildMetaObject)
-    };
+    return { metas: channels.map(buildMetaObject) };
   }
   return { metas: [] };
 });
 
 builder.defineMetaHandler(async ({ type, id }) => {
-  console.log("Richiesta meta:", { type, id });
   if (type === "tv" && id.startsWith("m3u:")) {
     const found = channels.find((ch) => ch.id === id);
     if (found) {
@@ -148,32 +144,15 @@ builder.defineMetaHandler(async ({ type, id }) => {
 });
 
 builder.defineStreamHandler(async ({ type, id }) => {
-  console.log("Richiesta stream:", { type, id });
   if (type === "tv" && id.startsWith("m3u:")) {
     const found = channels.find((ch) => ch.id === id);
     if (found) {
       return {
         streams: [
           {
-            name: "Proxy",
+            name: "Live TV",
             title: found.name,
-            url: buildProxyStreamUrl(found.url),
-            behaviorHints: {
-              notWebReady: true
-            }
-          },
-          {
-            name: "Diretto (VLC UA)",
-            title: `${found.name} (Diretto)`,
-            url: found.url,
-            behaviorHints: {
-              notWebReady: true,
-              proxyHeaders: {
-                request: {
-                  "User-Agent": "VLC/3.0.20 LibVLC/3.0.20"
-                }
-              }
-            }
+            url: buildProxyStreamUrl(found.url)
           }
         ]
       };
