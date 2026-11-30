@@ -5,6 +5,7 @@ const parser = require("iptv-playlist-parser");
 
 const M3U_FILE = process.env.M3U_FILE || "world.m3u";
 const PROXY_URL = (process.env.PROXY_URL || "https://nekbestia-proxy-gafan.fly.dev").replace(/\/+$/, "");
+const PORT = process.env.PORT || 8080;
 
 function buildProxyStreamUrl(streamUrl) {
   if (!PROXY_URL) return streamUrl;
@@ -107,7 +108,7 @@ function toMeta(ch) {
 
 const manifest = {
   id: "org.livetv.stremio",
-  version: "1.1.3",
+  version: "1.1.4",
   name: "Live TV Sport Italia",
   description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
   resources: ["catalog", "meta", "stream"],
@@ -159,8 +160,4 @@ builder.defineStreamHandler(async ({ type, id }) => {
   return { streams: [] };
 });
 
-const port = process.env.PORT || 8080;
-serveHTTP(builder.getInterface(), { port });
-
-const port = process.env.PORT || 8080;
-serveHTTP(builder.getInterface(), { port });
+serveHTTP(builder.getInterface(), { port: PORT });
