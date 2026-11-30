@@ -95,7 +95,7 @@ console.log(`Canali sportivi italiani caricati: ${channels.length}`);
 
 const manifest = {
   id: "org.livetv.stremio",
-  version: "1.1.6",
+  version: "1.1.7",
   name: "Live TV Sport Italia",
   description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
   resources: ["catalog", "stream"],
@@ -138,13 +138,17 @@ builder.defineStreamHandler(async ({ type, id }) => {
   if (type === "tv" && id.startsWith("m3u:")) {
     const found = channels.find((ch) => ch.id === id);
     if (found) {
-      const streamUrl = buildProxyStreamUrl(found.url);
       return {
         streams: [
           {
-            name: "Live TV",
+            name: "Proxy",
             title: found.name,
-            url: streamUrl
+            url: buildProxyStreamUrl(found.url)
+          },
+          {
+            name: "Diretto",
+            title: `${found.name} (Diretto)`,
+            url: found.url
           }
         ]
       };
