@@ -92,26 +92,12 @@ function loadChannels() {
 
 const channels = loadChannels();
 
-function toMeta(ch) {
-  const meta = {
-    id: ch.id,
-    type: "tv",
-    name: ch.name,
-    genres: [ch.group]
-  };
-  if (ch.logo) {
-    meta.poster = ch.logo;
-    meta.posterShape = "square";
-  }
-  return meta;
-}
-
 const manifest = {
   id: "org.livetv.stremio",
-  version: "1.1.4",
+  version: "1.1.5",
   name: "Live TV Sport Italia",
   description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
-  resources: ["catalog", "meta", "stream"],
+  resources: ["catalog", "stream"],
   types: ["tv"],
   catalogs: [
     {
@@ -127,19 +113,18 @@ const builder = new addonBuilder(manifest);
 
 builder.defineCatalogHandler(async ({ type, id }) => {
   if (type === "tv" && id === "livetv-catalog") {
-    return { metas: channels.map(toMeta) };
+    return {
+      metas: channels.map((ch) => ({
+        id: ch.id,
+        type: "tv",
+        name: ch.name,
+        poster: ch.logo || undefined,
+        posterShape: "square",
+        genres: [ch.group]
+      }))
+    };
   }
   return { metas: [] };
-});
-
-builder.defineMetaHandler(async ({ type, id }) => {
-  if (type === "tv" && id.startsWith("m3u:")) {
-    const found = channels.find((ch) => ch.id === id);
-    if (found) {
-      return { meta: toMeta(found) };
-    }
-  }
-  return { meta: null };
 });
 
 builder.defineStreamHandler(async ({ type, id }) => {
@@ -149,9 +134,13 @@ builder.defineStreamHandler(async ({ type, id }) => {
       return {
         streams: [
           {
-            name: "Proxy",
+            name: "Live TV",
             title: found.name,
-            url: buildProxyStreamUrl(found.url)
+            url: buildProxyStreamUrl(found.url),
+            behaviorHints: {
+              notWebReady: false,
+              bingeGroup: "livetv-sport"
+            }
           }
         ]
       };
