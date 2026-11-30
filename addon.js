@@ -85,16 +85,17 @@ function loadChannels() {
       id: makeId(item.url, idx),
       name: item.name.trim(),
       url: item.url.trim(),
-      logo: item.tvg && item.tvg.logo ? item.tvg.logo.trim() : null,
-      group: item.group && item.group.title ? item.group.title.trim() : "Sport Italia"
+      logo: item.tvg && item.tvg.logo && item.tvg.logo.trim() ? item.tvg.logo.trim() : null,
+      group: item.group && item.group.title && item.group.title.trim() ? item.group.title.trim() : "Sport Italia"
     }));
 }
 
 const channels = loadChannels();
+console.log(`Canali sportivi italiani caricati: ${channels.length}`);
 
 const manifest = {
   id: "org.livetv.stremio",
-  version: "1.1.5",
+  version: "1.1.6",
   name: "Live TV Sport Italia",
   description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
   resources: ["catalog", "stream"],
@@ -114,37 +115,41 @@ const builder = new addonBuilder(manifest);
 builder.defineCatalogHandler(async ({ type, id }) => {
   if (type === "tv" && id === "livetv-catalog") {
     return {
-      metas: channels.map((ch) => ({
-        id: ch.id,
-        type: "tv",
-        name: ch.name,
-        poster: ch.logo || undefined,
-        posterShape: "square",
-        genres: [ch.group]
-      }))
+      metas: channels.map((ch) => {
+        const meta = {
+          id: ch.id,
+          type: "tv",
+          name: ch.name,
+          genres: [ch.group]
+        };
+        if (ch.logo) {
+          meta.poster = ch.logo;
+          meta.posterShape = "square";
+        }
+        return meta;
+      })
     };
   }
   return { metas: [] };
 });
 
 builder.defineStreamHandler(async ({ type, id }) => {
+  console.log("Richiesta stream:", { type, id });
   if (type === "tv" && id.startsWith("m3u:")) {
     const found = channels.find((ch) => ch.id === id);
     if (found) {
+      const streamUrl = buildProxyStreamUrl(found.url);
       return {
         streams: [
           {
             name: "Live TV",
             title: found.name,
-            url: buildProxyStreamUrl(found.url),
-            behaviorHints: {
-              notWebReady: false,
-              bingeGroup: "livetv-sport"
-            }
+            url: streamUrl
           }
         ]
       };
     }
+    console.log("ID non trovato tra i canali caricati:", id);
   }
   return { streams: [] };
 });
