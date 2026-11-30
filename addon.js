@@ -93,12 +93,27 @@ function loadChannels() {
 const channels = loadChannels();
 console.log(`Canali sportivi italiani caricati: ${channels.length}`);
 
+function buildMetaObject(ch) {
+  const meta = {
+    id: ch.id,
+    type: "tv",
+    name: ch.name,
+    genres: [ch.group]
+  };
+  if (ch.logo) {
+    meta.poster = ch.logo;
+    meta.posterShape = "square";
+    meta.background = ch.logo;
+  }
+  return meta;
+}
+
 const manifest = {
   id: "org.livetv.stremio",
-  version: "1.1.7",
+  version: "1.2.0",
   name: "Live TV Sport Italia",
   description: `Canali sportivi italiani caricati da ${M3U_FILE}`,
-  resources: ["catalog", "stream"],
+  resources: ["catalog", "meta", "stream"],
   types: ["tv"],
   catalogs: [
     {
@@ -115,22 +130,21 @@ const builder = new addonBuilder(manifest);
 builder.defineCatalogHandler(async ({ type, id }) => {
   if (type === "tv" && id === "livetv-catalog") {
     return {
-      metas: channels.map((ch) => {
-        const meta = {
-          id: ch.id,
-          type: "tv",
-          name: ch.name,
-          genres: [ch.group]
-        };
-        if (ch.logo) {
-          meta.poster = ch.logo;
-          meta.posterShape = "square";
-        }
-        return meta;
-      })
+      metas: channels.map(buildMetaObject)
     };
   }
   return { metas: [] };
+});
+
+builder.defineMetaHandler(async ({ type, id }) => {
+  console.log("Richiesta meta:", { type, id });
+  if (type === "tv" && id.startsWith("m3u:")) {
+    const found = channels.find((ch) => ch.id === id);
+    if (found) {
+      return { meta: buildMetaObject(found) };
+    }
+  }
+  return { meta: null };
 });
 
 builder.defineStreamHandler(async ({ type, id }) => {
@@ -153,7 +167,6 @@ builder.defineStreamHandler(async ({ type, id }) => {
         ]
       };
     }
-    console.log("ID non trovato tra i canali caricati:", id);
   }
   return { streams: [] };
 });
