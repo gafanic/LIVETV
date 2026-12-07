@@ -1,42 +1,12 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="RDS.(FR).CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chicago_Bears_vs_Jacksonville_Jaguars.png",[NFL] 2026-12-06 18:00 - NFL - Chicago Bears vs Jacksonville Jaguars (RDS (FR) CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20(FR)%20CA&code=ca&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.NFL.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chicago_Bears_vs_Jacksonville_Jaguars.png",[NFL] 2026-12-06 18:00 - NFL - Chicago Bears vs Jacksonville Jaguars (Sky Sports NFL FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20NFL%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chicago_Bears_vs_Jacksonville_Jaguars.png",[NFL] 2026-12-06 18:00 - NFL - Chicago Bears vs Jacksonville Jaguars (Sky Sports Main Event FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.1.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chicago_Bears_vs_Jacksonville_Jaguars.png",[NFL] 2026-12-06 18:00 - NFL - Chicago Bears vs Jacksonville Jaguars (beIN SPORTS 1 FR FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chicago_Bears_vs_Jacksonville_Jaguars.png",[NFL] 2026-12-06 18:00 - NFL - Chicago Bears vs Jacksonville Jaguars (ESPN 2 HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="CBS.2.(WCBS).New.York.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cleveland_Browns_vs_Cincinnati_Bengals.png",[NFL] 2026-12-06 18:00 - NFL - Cleveland Browns vs Cincinnati Bengals (CBS 2 (WCBS) New York HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%202%20(WCBS)%20New%20York%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.2.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cleveland_Browns_vs_Cincinnati_Bengals.png",[NFL] 2026-12-06 18:00 - NFL - Cleveland Browns vs Cincinnati Bengals (Max Sport 2 FHD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="FOX.Sports.3.Premium.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cleveland_Browns_vs_Cincinnati_Bengals.png",[NFL] 2026-12-06 18:00 - NFL - Cleveland Browns vs Cincinnati Bengals (FOX Sports 3 Premium HD ARG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%20Sports%203%20Premium%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_Orleans_Saints_vs_Green_Bay_Packers.png",[NFL] 2026-12-06 18:00 - NFL - New Orleans Saints vs Green Bay Packers (TSN 1 FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Tennis.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_Orleans_Saints_vs_Green_Bay_Packers.png",[NFL] 2026-12-06 18:00 - NFL - New Orleans Saints vs Green Bay Packers (Sky Sports Tennis FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Tennis%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="FOX.5.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_York_Giants_vs_San_Francisco_49ers.png",[NFL] 2026-12-06 18:00 - NFL - New York Giants vs San Francisco 49ers (FOX 5 New York)
-https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%205%20New%20York&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="5Action.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_York_Giants_vs_San_Francisco_49ers.png",[NFL] 2026-12-06 18:00 - NFL - New York Giants vs San Francisco 49ers (5Action HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=5Action%20HD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.3.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_York_Giants_vs_San_Francisco_49ers.png",[NFL] 2026-12-06 18:00 - NFL - New York Giants vs San Francisco 49ers (ESPN 3 FHD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="RTL.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_York_Giants_vs_San_Francisco_49ers.png",[NFL] 2026-12-06 18:00 - NFL - New York Giants vs San Francisco 49ers (RTL FHD DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=RTL%20FHD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Fox.Sports.2.Argentina.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_York_Giants_vs_San_Francisco_49ers.png",[NFL] 2026-12-06 18:00 - NFL - New York Giants vs San Francisco 49ers (Fox Sports 2 Argentina HD ARG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%202%20Argentina%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.8.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tampa_Bay_Buccaneers_vs_Los_Angeles_Chargers.png",[NFL] 2026-12-06 18:00 - NFL - Tampa Bay Buccaneers vs Los Angeles Chargers (VIP beIN SPORTS 8 FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%208%20FHD&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="FOX.Sports.3.Premium.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Denver_Broncos_vs_Miami_Dolphins.png",[NFL] 2026-12-06 21:05 - NFL - Denver Broncos vs Miami Dolphins (FOX Sports 3 Premium HD ARG)
 https://cdnlivetv.tv/api/v1/channels/player/?name=FOX%20Sports%203%20Premium%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Football.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Carolina_Panthers.png",[NFL] 2026-12-06 21:25 - NFL - Minnesota Vikings vs Carolina Panthers (Sky Sports Football FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Football%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Carolina_Panthers.png",[NFL] 2026-12-06 21:25 - NFL - Minnesota Vikings vs Carolina Panthers (TSN 1 FHD CA)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="RDS.(FR).CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Carolina_Panthers.png",[NFL] 2026-12-06 21:25 - NFL - Minnesota Vikings vs Carolina Panthers (RDS (FR) CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20(FR)%20CA&code=ca&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="RDS.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Carolina_Panthers.png",[NFL] 2026-12-06 21:25 - NFL - Minnesota Vikings vs Carolina Panthers (RDS CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20CA&code=ca&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TV2.Sport.HD.DK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Carolina_Panthers.png",[NFL] 2026-12-06 21:25 - NFL - Minnesota Vikings vs Carolina Panthers (TV2 Sport HD DK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%20HD%20DK&code=dk&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="ESPN.2.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Vikings_vs_Carolina_Panthers.png",[NFL] 2026-12-06 21:25 - NFL - Minnesota Vikings vs Carolina Panthers (ESPN 2 HD BR)
@@ -51,8 +21,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Channel%205%20FHD%20UK&code=gb
 https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%202%20(WCBS)%20New%20York%20HD%20US&code=us&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sports.NFL.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_England_Patriots_vs_Buffalo_Bills.png",[NFL] 2026-12-06 21:25 - NFL - New England Patriots vs Buffalo Bills (Sky Sports NFL FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20NFL%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_England_Patriots_vs_Buffalo_Bills.png",[NFL] 2026-12-06 21:25 - NFL - New England Patriots vs Buffalo Bills (Sky Sports Main Event FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_England_Patriots_vs_Buffalo_Bills.png",[NFL] 2026-12-06 21:25 - NFL - New England Patriots vs Buffalo Bills (Sky Sports Main Event HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="RTL.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_England_Patriots_vs_Buffalo_Bills.png",[NFL] 2026-12-06 21:25 - NFL - New England Patriots vs Buffalo Bills (RTL FHD DE)
 https://cdnlivetv.tv/api/v1/channels/player/?name=RTL%20FHD%20DE&code=de&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="beIN.SPORTS.1.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_England_Patriots_vs_Buffalo_Bills.png",[NFL] 2026-12-06 21:25 - NFL - New England Patriots vs Buffalo Bills (beIN SPORTS 1 FR FHD)
@@ -61,12 +31,10 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FR%20FHD&c
 https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%202%20Argentina%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="ESPN.3.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_England_Patriots_vs_Buffalo_Bills.png",[NFL] 2026-12-06 21:25 - NFL - New England Patriots vs Buffalo Bills (ESPN 3 FHD NL)
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NBC.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (NBC US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NBC%20US&code=us&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="NBC.4.(WNBC).New.York.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (NBC 4 (WNBC) New York HD US)
 https://cdnlivetv.tv/api/v1/channels/player/?name=NBC%204%20(WNBC)%20New%20York%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="RDS.(FR).CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (RDS (FR) CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20(FR)%20CA&code=ca&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="RDS.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (RDS CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20CA&code=ca&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (TSN 1 FHD CA)
 https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="TSN.4.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (TSN 4 FHD CA)
@@ -75,8 +43,8 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%204%20FHD%20CA&code=&user=
 https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%205%20FHD%20CA&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Sky.Sports.NFL.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (Sky Sports NFL FHD UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20NFL%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (Sky Sports Main Event FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (Sky Sports Main Event HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=gb&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="beIN.SPORTS.1.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (beIN SPORTS 1 FR FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="RTL.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Steelers_vs_Houston_Texans.png",[NFL] 2026-12-07 01:20 - NFL - Pittsburgh Steelers vs Houston Texans (RTL FHD DE)
