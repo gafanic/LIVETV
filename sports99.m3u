@@ -1,3 +1,13 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rzeszow_W_vs_LKS_Lodz_W.png",[Volleyball] 2026-12-21 19:30 - Orlen Liga Women - Rzeszow W vs LKS Lodz W (Polsat Sport Extra 2 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="SONY.TEN.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bengaluru_vs_RoundGlass_Punjab.png",[Soccer] 2026-12-22 11:30 - Indian Super League - Bengaluru vs RoundGlass Punjab (SONY TEN 2)
+https://cdnlivetv.tv/api/v1/channels/player/?name=SONY%20TEN%202&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="SONY.TEN.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Goa_vs_Mohun_Bagan.png",[Soccer] 2026-12-22 14:00 - Indian Super League - Goa vs Mohun Bagan (SONY TEN 2)
+https://cdnlivetv.tv/api/v1/channels/player/?name=SONY%20TEN%202&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Magenta.Sport.3.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sporting_Braga_vs_Academico_Viseu.png",[Soccer] 2026-12-22 18:45 - Portugal - Primeira Liga - Sporting Braga vs Academico Viseu (Magenta Sport 3 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%203%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Premier.Sports.1.Ireland.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Premier Sports 1 Ireland HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.3.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Sport TV 3 PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%203%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="RDS.2.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Canada_U20_vs_Sweden_U20.png",[Hockey] 2026-12-22 23:00 - International Friendly - Canada U20 vs Sweden U20 (RDS 2 CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%202%20CA&code=ca&user=cdnlivetv&plan=free
