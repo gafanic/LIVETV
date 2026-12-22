@@ -1,5 +1,73 @@
 {
     "Tuesday 22nd Dec 2026 - Schedule Time UK GMT": {
+        "Merry Christmas\ud83c\udf84\ud83c\udf85": [
+            {
+                "time": "21:58",
+                "event": "\ud83e\udd8c\u26c4 Best Christmas Movies & TV Specials",
+                "channels": [
+                    {
+                        "channel_name": "Sky Cinema Christmas",
+                        "channel_id": "760"
+                    },
+                    {
+                        "channel_name": "Freeform",
+                        "channel_id": "301"
+                    },
+                    {
+                        "channel_name": "The Hallmark Channel",
+                        "channel_id": "320"
+                    },
+                    {
+                        "channel_name": "FX USA",
+                        "channel_id": "317"
+                    },
+                    {
+                        "channel_name": "Great American Family Channel (GAC)",
+                        "channel_id": "699"
+                    },
+                    {
+                        "channel_name": "TBS USA",
+                        "channel_id": "336"
+                    },
+                    {
+                        "channel_name": "TCM USA",
+                        "channel_id": "644"
+                    },
+                    {
+                        "channel_name": "FX Movie Channel",
+                        "channel_id": "381"
+                    },
+                    {
+                        "channel_name": "Lifetime Network",
+                        "channel_id": "326"
+                    },
+                    {
+                        "channel_name": "Disney Channel",
+                        "channel_id": "312"
+                    },
+                    {
+                        "channel_name": "AMC USA",
+                        "channel_id": "303"
+                    },
+                    {
+                        "channel_name": "Hallmark Movies & Mysterie",
+                        "channel_id": "296"
+                    },
+                    {
+                        "channel_name": "FXX USA",
+                        "channel_id": "298"
+                    },
+                    {
+                        "channel_name": "E! USA",
+                        "channel_id": "315"
+                    },
+                    {
+                        "channel_name": "Lifetime Movies Network (LMN)",
+                        "channel_id": "389"
+                    }
+                ]
+            }
+        ],
         "Upcoming Events": [
             {
                 "time": "08:30",
@@ -1920,6 +1988,14 @@
                     {
                         "channel_name": "Monumental Sports Network",
                         "channel_id": "778"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4065"
                     }
                 ]
             },
@@ -1998,6 +2074,14 @@
                     {
                         "channel_name": "Sport 5 Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4066"
                     }
                 ]
             },
@@ -2080,6 +2164,14 @@
                     {
                         "channel_name": "Sport 5 Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5013"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4067"
                     }
                 ]
             }
@@ -2892,7 +2984,9 @@
                         "channel_id": "00"
                     }
                 ]
-            },
+            }
+        ],
+        "Women's College Basketball \ud83c\udfc0": [
             {
                 "time": "16:00",
                 "event": "\ud83c\udfc0 Women's College Basketball : UMass Lowell \ud83c\uddfa\ud83c\uddf8 vs Northeastern \ud83c\uddfa\ud83c\uddf8",
@@ -3494,7 +3588,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "18:27",
+                "time": "21:58",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3504,7 +3598,7 @@
                 ]
             },
             {
-                "time": "18:27",
+                "time": "21:58",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3692,6 +3786,14 @@
                     {
                         "channel_name": "truTV USA",
                         "channel_id": "341"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4050"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001"
                     }
                 ]
             },
@@ -3710,6 +3812,14 @@
                     {
                         "channel_name": "Nova SPORT 1 CZ",
                         "channel_id": "1021"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4051"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002"
                     }
                 ]
             },
@@ -3736,6 +3846,14 @@
                     {
                         "channel_name": "Arena 5 Premium Serbia",
                         "channel_id": "6"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4052"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2003"
                     }
                 ]
             },
@@ -3754,6 +3872,14 @@
                     {
                         "channel_name": "V Sport Xtra",
                         "channel_id": "18"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4053"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2004"
                     }
                 ]
             },
@@ -3776,6 +3902,14 @@
                     {
                         "channel_name": "beIN Sports 4 Max France",
                         "channel_id": "494"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4054"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2005"
                     }
                 ]
             },
@@ -3810,6 +3944,14 @@
                     {
                         "channel_name": "V Sport Vinter",
                         "channel_id": "19"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4055"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2006"
                     }
                 ]
             },
@@ -3828,6 +3970,14 @@
                     {
                         "channel_name": "V Sport 1",
                         "channel_id": "20"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4056"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2007"
                     }
                 ]
             },
@@ -3842,6 +3992,14 @@
                     {
                         "channel_name": "Sportsnet West",
                         "channel_id": "407"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4057"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2008"
                     }
                 ]
             },
@@ -3856,6 +4014,14 @@
                     {
                         "channel_name": "ESPN2 Brazil",
                         "channel_id": "82"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4058"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2009"
                     }
                 ]
             },
@@ -3886,6 +4052,14 @@
                     {
                         "channel_name": "ESPN3 Argentina",
                         "channel_id": "798"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4059"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2010"
                     }
                 ]
             },
@@ -3908,6 +4082,14 @@
                     {
                         "channel_name": "Nova SPORT 2 CZ",
                         "channel_id": "1022"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4060"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2011"
                     }
                 ]
             }
