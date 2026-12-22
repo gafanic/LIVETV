@@ -1,17 +1,3 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="CBC.Sport.AZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Safa_Baku_vs_Qarabag.png",[Soccer] 2026-12-21 14:00 - Azerbaijan - Premier Liqa - Safa Baku vs Qarabağ (CBC Sport AZ)
-https://cdnlivetv.tv/api/v1/channels/player/?name=CBC%20Sport%20AZ&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chelsea_vs_Aston_Villa.png",[Soccer] 2026-12-21 20:00 - England - Premier League - Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 vs Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Main Event HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chelsea_vs_Aston_Villa.png",[Soccer] 2026-12-21 20:00 - England - Premier League - Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 vs Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema Sport 2 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Premier.Sports.1.Ireland.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Athletic_Club_vs_Real_Betis.png",[Soccer] 2026-12-21 20:00 - Spain - La Liga - Athletic Club vs Real Betis (Premier Sports 1 Ireland FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20FHD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bielsko_Biala_W_vs_Bydgoszcz_W.png",[Volleyball] 2026-12-21 16:30 - Orlen Liga Women - Bielsko-Biala W vs Bydgoszcz W (Polsat Sport 1 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rzeszow_W_vs_LKS_Lodz_W.png",[Volleyball] 2026-12-21 19:30 - Orlen Liga Women - Rzeszow W vs LKS Lodz W (Polsat Sport 1 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-21 12:40 - Darts -  vs  (Sky Sports Main Event HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-21 19:00 - Darts -  vs  (Sky Sports Main Event HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rzeszow_W_vs_LKS_Lodz_W.png",[Volleyball] 2026-12-21 19:30 - Orlen Liga Women - Rzeszow W vs LKS Lodz W (Polsat Sport Extra 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
