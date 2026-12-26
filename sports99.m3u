@@ -1,35 +1,19 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="NBC.4.(WNBC).New.York.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Liverpool.png",[Soccer] 2026-12-26 17:30 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (NBC 4 (WNBC) New York HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NBC%204%20(WNBC)%20New%20York%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NBC.4.(WNBC).New.York.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Newcastle_United_vs_Manchester_City.png",[Soccer] 2026-12-26 20:00 - England - Premier League - Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (NBC 4 (WNBC) New York HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NBC%204%20(WNBC)%20New%20York%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.5.Live.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tasmania_JackJumpers_vs_South_East_Melbourne.png",[Basketball] 2026-12-26 08:30 - NBL - Tasmania JackJumpers vs South East Melbourne (Sport 5 Live HD IL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20Live%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Zielona_Gora_vs_Szczecin.png",[Basketball] 2026-12-26 11:30 - Polish Basketball League - Zielona Gora vs Szczecin (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Energa_Black_S_upsk_vs_Energa_Trefl_Sopot.png",[Basketball] 2026-12-26 14:00 - Poland  PLK - Energa Black Słupsk vs Energa Trefl Sopot (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Twarde_Pierniki_Torun_vs_Anwil_Wroclawek.png",[Basketball] 2026-12-26 16:30 - Poland  PLK - Twarde Pierniki Torun vs Anwil Wroclawek (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Magenta.Sport.6.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cayirova_vs_Anadolu_Efes.png",[Basketball] 2026-12-26 17:30 - Süper Ligi - Cayirova vs Anadolu Efes (Magenta Sport 6 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%206%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Slask_Wroclaw_vs_Legia.png",[Basketball] 2026-12-26 19:00 - Polish Basketball League - Slask Wroclaw vs Legia (Polsat Sport Extra 4 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rigas_Zelli_vs_CB_San_Pablo_Burgos.png",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto HD ES)
-https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="FloHockey.14.|.2026.Savannah.Ghost.Pirates.vs.Atlanta.Gladiatorsⓧ.|.Sat.Dec.26.2026.7:10PM.ET" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Savannah_Ghost_Pirates_vs_Atlanta_Gladiators.png",[Hockey] 2026-12-26 00:10 - ECHL - Savannah Ghost Pirates vs Atlanta Gladiators (FloHockey 14 | 2026 Savannah Ghost Pirates vs Atlanta Gladiatorsⓧ | Sat Dec 26 2026 7:10PM ET)
-https://cdnlivetv.tv/api/v1/channels/player/?name=FloHockey%2014%20%7C%202026%20Savannah%20Ghost%20Pirates%20vs%20Atlanta%20Gladiators%E2%93%A7%20%7C%20Sat%20Dec%2026%202026%207%3A10PM%20ET&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Skelleftea_vs_Lulea.png",[Hockey] 2026-12-26 14:15 - Sweden - SHL - Skelleftea vs Lulea (TV4 Hockey SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/HV_71_vs_Rogle.png",[Hockey] 2026-12-26 17:00 - Sweden - SHL - HV 71 vs Rogle (TV4 Hockey SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="-=.Reload.your.playlist.F1.=-" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Motorsport] 2026-12-26 19:00 - The F1 Show -  vs  (-= Reload your playlist F1 =-)
-https://cdnlivetv.tv/api/v1/channels/player/?name=-%3D%20Reload%20your%20playlist%20F1%20%3D-&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.F1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Motorsport] 2026-12-26 19:00 - The F1 Show -  vs  (Sky Sports F1 HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20F1%20HD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="1:00.AM.EDT.Grand.Prix.of.Australia.10/25.[SPORTSNET+]" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Motorsport] 2026-12-26 19:00 - The F1 Show -  vs  (1:00 AM EDT Grand Prix of Australia 10/25 [SPORTSNET+])
-https://cdnlivetv.tv/api/v1/channels/player/?name=1%3A00%20AM%20EDT%20Grand%20Prix%20of%20Australia%2010%2F25%20%5BSPORTSNET%2B%5D&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chrisean_Rock_vs_Morgan_Victory.png",[MMA] 2026-12-26 00:00 - Boxing - Chrisean Rock vs Morgan Victory (UFC 2)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%202&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="UFC.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-26 12:10 - RWS 81st Anniversary -  vs  (UFC 2)
-https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%202&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ORF.Sport+.HD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Flyers_Wels_vs_Swans_Gmunden.png",[Basketball] 2026-12-26 16:30 - Austria Superliga - Flyers Wels vs Swans Gmunden (ORF Sport+ HD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ORF%20Sport%2B%20HD%20AT&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="AT&T.SportsNet.Pittsburgh.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Penguins_vs_Carolina_Hurricanes.png",[Hockey] 2026-12-26 00:00 - NHL - Pittsburgh Penguins vs Carolina Hurricanes (AT&T SportsNet Pittsburgh HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=AT%26T%20SportsNet%20Pittsburgh%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/USA_U20_vs_Germany_U20.png",[Hockey] 2026-12-26 01:30 - World Championship U20 - USA U20 vs Germany U20 (NHL Network HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Vegas_Golden_Knights_vs_San_Jose_Sharks.png",[Hockey] 2026-12-26 03:00 - NHL - Vegas Golden Knights vs San Jose Sharks (V Sport Vinter SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Czech_Republic_U20_vs_Norway_U20.png",[Hockey] 2026-12-26 18:00 - World Championship U20 - Czech Republic U20 vs Norway U20 (NHL Network HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sweden_U20_vs_Finland_U20.png",[Hockey] 2026-12-26 20:30 - World Championship U20 - Sweden U20 vs Finland U20 (NHL Network HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Canada_U20_vs_Switzerland_U20.png",[Hockey] 2026-12-26 23:00 - World Championship U20 - Canada U20 vs Switzerland U20 (NHL Network HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tampa_Bay_Lightning_vs_Florida_Panthers.png",[Hockey] 2026-12-26 23:00 - NHL - Tampa Bay Lightning vs Florida Panthers (V Sport Vinter SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="FITE.by.Triller.24/7.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chrisean_Rock_vs_Morgan_Victory.png",[MMA] 2026-12-26 00:00 - Boxing - Chrisean Rock vs Morgan Victory (FITE by Triller 24/7 US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=FITE%20by%20Triller%2024%2F7%20US&code=us&user=cdnlivetv&plan=free
