@@ -1,19 +1,7 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="ORF.Sport+.HD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Flyers_Wels_vs_Swans_Gmunden.png",[Basketball] 2026-12-26 16:30 - Austria Superliga - Flyers Wels vs Swans Gmunden (ORF Sport+ HD AT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ORF%20Sport%2B%20HD%20AT&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="AT&T.SportsNet.Pittsburgh.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Pittsburgh_Penguins_vs_Carolina_Hurricanes.png",[Hockey] 2026-12-26 00:00 - NHL - Pittsburgh Penguins vs Carolina Hurricanes (AT&T SportsNet Pittsburgh HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=AT%26T%20SportsNet%20Pittsburgh%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/USA_U20_vs_Germany_U20.png",[Hockey] 2026-12-26 01:30 - World Championship U20 - USA U20 vs Germany U20 (NHL Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Vegas_Golden_Knights_vs_San_Jose_Sharks.png",[Hockey] 2026-12-26 03:00 - NHL - Vegas Golden Knights vs San Jose Sharks (V Sport Vinter SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Czech_Republic_U20_vs_Norway_U20.png",[Hockey] 2026-12-26 18:00 - World Championship U20 - Czech Republic U20 vs Norway U20 (NHL Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sweden_U20_vs_Finland_U20.png",[Hockey] 2026-12-26 20:30 - World Championship U20 - Sweden U20 vs Finland U20 (NHL Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Canada_U20_vs_Switzerland_U20.png",[Hockey] 2026-12-26 23:00 - World Championship U20 - Canada U20 vs Switzerland U20 (NHL Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tampa_Bay_Lightning_vs_Florida_Panthers.png",[Hockey] 2026-12-26 23:00 - NHL - Tampa Bay Lightning vs Florida Panthers (V Sport Vinter SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="FITE.by.Triller.24/7.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chrisean_Rock_vs_Morgan_Victory.png",[MMA] 2026-12-26 00:00 - Boxing - Chrisean Rock vs Morgan Victory (FITE by Triller 24/7 US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=FITE%20by%20Triller%2024%2F7%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tottenham_Hotspur_vs_AFC_Bournemouth.png",[Soccer] 2026-12-26 15:00 - England - Premier League - Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Bournemouth 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Liverpool.png",[Soccer] 2026-12-26 17:30 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Newcastle_United_vs_Manchester_City.png",[Soccer] 2026-12-26 20:00 - England - Premier League - Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
