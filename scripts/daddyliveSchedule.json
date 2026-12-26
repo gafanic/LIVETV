@@ -2,7 +2,7 @@
     "Friday 25th Dec 2026 - Schedule Time UK GMT": {
         "Merry Christmas \ud83c\udf84\ud83c\udf85": [
             {
-                "time": "23:16",
+                "time": "01:30",
                 "event": "\ud83e\udd8c\u26c4 Best Christmas Movies & TV Specials",
                 "channels": [
                     {
@@ -562,6 +562,30 @@
                     {
                         "channel_name": "Sport 1 Israel",
                         "channel_id": "140"
+                    },
+                    {
+                        "channel_name": "USA Network",
+                        "channel_id": "3010"
+                    },
+                    {
+                        "channel_name": "TNT Sports 1 UK",
+                        "channel_id": "3001"
+                    },
+                    {
+                        "channel_name": "Canal+ Foot",
+                        "channel_id": "3051"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4102"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001"
                     }
                 ]
             },
@@ -572,6 +596,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "55"
+                    },
+                    {
+                        "channel_name": "DAZN Belgium",
+                        "channel_id": "3049"
                     }
                 ]
             },
@@ -728,6 +756,22 @@
                     {
                         "channel_name": "Sport 4 Israel",
                         "channel_id": "143"
+                    },
+                    {
+                        "channel_name": "USA Network",
+                        "channel_id": "3010"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4102"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5012"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002"
                     }
                 ]
             },
@@ -810,6 +854,22 @@
                     {
                         "channel_name": "beIN Sports HD 2",
                         "channel_id": "92"
+                    },
+                    {
+                        "channel_name": "Hub Premier 2",
+                        "channel_id": "3002"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4101"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5013"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2003"
                     }
                 ]
             },
@@ -896,6 +956,22 @@
                     {
                         "channel_name": "Sport 3 Israel",
                         "channel_id": "142"
+                    },
+                    {
+                        "channel_name": "Hub Premier 3",
+                        "channel_id": "3003"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4105"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5014"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2004"
                     }
                 ]
             },
@@ -1006,6 +1082,30 @@
                     {
                         "channel_name": "Sport 2 Israel",
                         "channel_id": "141"
+                    },
+                    {
+                        "channel_name": "Hub Premier 1",
+                        "channel_id": "3001"
+                    },
+                    {
+                        "channel_name": "DAZN2 Spain",
+                        "channel_id": "3030"
+                    },
+                    {
+                        "channel_name": "Canal+ Foot France",
+                        "channel_id": "3051"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4111"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5015"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2005"
                     }
                 ]
             },
@@ -1016,6 +1116,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "76"
+                    },
+                    {
+                        "channel_name": "DAZN Belgium",
+                        "channel_id": "3049"
                     }
                 ]
             },
@@ -1076,6 +1180,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "105"
+                    },
+                    {
+                        "channel_name": "DAZN Belgium",
+                        "channel_id": "3049"
                     }
                 ]
             },
@@ -1218,6 +1326,22 @@
                     {
                         "channel_name": "Sport 1 Israel",
                         "channel_id": "140"
+                    },
+                    {
+                        "channel_name": "Hub Premier 1",
+                        "channel_id": "3001"
+                    },
+                    {
+                        "channel_name": "DAZN1 Spain",
+                        "channel_id": "3030"
+                    },
+                    {
+                        "channel_name": "Canal+ Foot",
+                        "channel_id": "3051"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4101"
                     }
                 ]
             },
@@ -1280,6 +1404,14 @@
                     {
                         "channel_name": "5 GOLD Israel",
                         "channel_id": "148"
+                    },
+                    {
+                        "channel_name": "Viaplay Sports 1 UK",
+                        "channel_id": "3002"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4109"
                     }
                 ]
             },
@@ -1470,6 +1602,10 @@
                     {
                         "channel_name": "Sport 1 Israel",
                         "channel_id": "140"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4101"
                     }
                 ]
             },
@@ -2010,6 +2146,10 @@
                     {
                         "channel_name": "Sport 3 Israel",
                         "channel_id": "142"
+                    },
+                    {
+                        "channel_name": "beIN SPORTS 5 Turkey",
+                        "channel_id": "3091"
                     }
                 ]
             },
@@ -2684,6 +2824,14 @@
                     {
                         "channel_name": "V Sport Football",
                         "channel_id": "1"
+                    },
+                    {
+                        "channel_name": "CBS Sports Network",
+                        "channel_id": "3008"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4109"
                     }
                 ]
             },
@@ -2774,6 +2922,14 @@
                     {
                         "channel_name": "Sport 2 Israel",
                         "channel_id": "141"
+                    },
+                    {
+                        "channel_name": "CBS Sports Golazo",
+                        "channel_id": "3007"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4108"
                     }
                 ]
             },
@@ -2784,6 +2940,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "108"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3035"
                     }
                 ]
             },
@@ -2794,6 +2954,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "109"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3037"
                     }
                 ]
             },
@@ -2808,6 +2972,14 @@
                     {
                         "channel_name": "CBS Sports Network",
                         "channel_id": "308"
+                    },
+                    {
+                        "channel_name": "CBS Sports Network",
+                        "channel_id": "3008"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4109"
                     }
                 ]
             },
@@ -2818,6 +2990,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "151"
+                    },
+                    {
+                        "channel_name": "CBS Sports Golazo",
+                        "channel_id": "910"
                     }
                 ]
             },
@@ -2828,6 +3004,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "152"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3036"
                     }
                 ]
             },
@@ -2838,6 +3018,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "153"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3034"
                     }
                 ]
             },
@@ -2848,6 +3032,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "154"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3032"
                     }
                 ]
             },
@@ -2858,6 +3046,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "155"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3033"
                     }
                 ]
             },
@@ -2868,6 +3060,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "156"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3031"
                     }
                 ]
             },
@@ -2930,6 +3126,10 @@
                     {
                         "channel_name": "beIN Sports HD 5",
                         "channel_id": "95"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4118"
                     }
                 ]
             }
@@ -2970,6 +3170,10 @@
                     {
                         "channel_name": "Arena Sport 3 Serbia",
                         "channel_id": "431"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4108"
                     }
                 ]
             },
@@ -3224,6 +3428,10 @@
                     {
                         "channel_name": "SPFL Feed",
                         "channel_id": "185"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4110"
                     }
                 ]
             }
@@ -3530,7 +3738,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "23:16",
+                "time": "01:30",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3540,7 +3748,7 @@
                 ]
             },
             {
-                "time": "23:16",
+                "time": "01:30",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3590,6 +3798,10 @@
                     {
                         "channel_name": "TV4 Sport Live 1 Sweden",
                         "channel_id": "703"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 1 Sweden",
+                        "channel_id": "3061"
                     }
                 ]
             },
@@ -3608,6 +3820,10 @@
                     {
                         "channel_name": "STV 1 Slovenia",
                         "channel_id": "22"
+                    },
+                    {
+                        "channel_name": "TV4 Hockey Sweden",
+                        "channel_id": "3065"
                     }
                 ]
             },
@@ -3618,6 +3834,10 @@
                     {
                         "channel_name": "TV4 Sport Live 2 Sweden",
                         "channel_id": "704"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 2 Sweden",
+                        "channel_id": "3062"
                     }
                 ]
             },
@@ -3740,6 +3960,10 @@
                     {
                         "channel_name": "TV4 Hockey Sweden",
                         "channel_id": "700"
+                    },
+                    {
+                        "channel_name": "TV4 Hockey Sweden",
+                        "channel_id": "3065"
                     }
                 ]
             },
@@ -3750,6 +3974,10 @@
                     {
                         "channel_name": "TV4 Sport Live 3 Sweden",
                         "channel_id": "705"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 3 Sweden",
+                        "channel_id": "3063"
                     }
                 ]
             },
@@ -3760,6 +3988,10 @@
                     {
                         "channel_name": "TV4 Sport Live 4 Sweden",
                         "channel_id": "706"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 4 Sweden",
+                        "channel_id": "3064"
                     }
                 ]
             },
@@ -4414,6 +4646,10 @@
                     {
                         "channel_name": "Nova SPORT 1 CZ",
                         "channel_id": "1021"
+                    },
+                    {
+                        "channel_name": "Sportsnet World",
+                        "channel_id": "3005"
                     }
                 ]
             },
@@ -4436,6 +4672,10 @@
                     {
                         "channel_name": "SuperSport Action",
                         "channel_id": "420"
+                    },
+                    {
+                        "channel_name": "Sportsnet World",
+                        "channel_id": "3005"
                     }
                 ]
             },
