@@ -2,9 +2,6 @@
 #EXTINF:-1 tvg-name="DADDYLIVE" group-title="Eventi Live DLHD",DADDYLIVE
 https://example.com.m3u8
 
-#EXTINF:-1 tvg-id="italyseriebmodenavspalermo" tvg-name="All Soccer Events ⚽ | ⚽ Italy - Serie B : Modena 🇮🇹 vs Palermo 🇮🇹 (11:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Modena_vs_Palermo.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ Italy - Serie B : Modena 🇮🇹 vs Palermo 🇮🇹 (11:30)
-https://thedaddy.li/watch.php?id=55
-
 #EXTINF:-1 tvg-id="englandpremierleaguecoventrycityvschelsea" tvg-name="All Soccer Events ⚽ | ⚽ England - Premier League : Coventry City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (14:00)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Coventry_City_vs_Chelsea.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Premier League : Coventry City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (14:00)
 https://thedaddy.li/watch.php?id=870
 
@@ -41,14 +38,8 @@ https://thedaddy.li/watch.php?id=461
 #EXTINF:-1 tvg-id="englandpremierleaguecrystalpalacevsarsenal" tvg-name="All Soccer Events ⚽ | ⚽ England - Premier League : Crystal Palace 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png" group-title="Eventi Live DLHD",All Soccer Events ⚽ | ⚽ England - Premier League : Crystal Palace 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (19:00)
 https://thedaddy.li/watch.php?id=870
 
-#EXTINF:-1 tvg-id="ucicyclocrossworldcupnamurwomen" tvg-name="Cycling 🚴 | 🚴 UCI Cyclo-Cross World Cup | Namur Women 🇧🇪 (12:30)" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 UCI Cyclo-Cross World Cup | Namur Women 🇧🇪 (12:30)
-https://thedaddy.li/watch.php?id=878
-
 #EXTINF:-1 tvg-id="ucicyclocrossworldcupnamurmen" tvg-name="Cycling 🚴 | 🚴 UCI Cyclo-Cross World Cup | Namur Men 🇧🇪 (14:00)" group-title="Eventi Live DLHD",Cycling 🚴 | 🚴 UCI Cyclo-Cross World Cup | Namur Men 🇧🇪 (14:00)
 https://thedaddy.li/watch.php?id=878
-
-#EXTINF:-1 tvg-id="unitedrugbychampionshiptrevisovszebre" tvg-name="Rugby Union 🏉 | 🏉 United Rugby Championship : Treviso 🇮🇹 vs Zebre 🇮🇹 (13:30)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Treviso_vs_Zebre.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 United Rugby Championship : Treviso 🇮🇹 vs Zebre 🇮🇹 (13:30)
-https://thedaddy.li/watch.php?id=462
 
 #EXTINF:-1 tvg-id="unitedrugbychampionshipmunstervsleinster" tvg-name="Rugby Union 🏉 | 🏉 United Rugby Championship : Munster 🇮🇪 vs Leinster 🇮🇪 (19:45)" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Munster_vs_Leinster.png" group-title="Eventi Live DLHD",Rugby Union 🏉 | 🏉 United Rugby Championship : Munster 🇮🇪 vs Leinster 🇮🇪 (19:45)
 https://thedaddy.li/watch.php?id=462
