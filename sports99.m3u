@@ -1,39 +1,41 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sampdoria_vs_Verona.png",[Soccer] 2026-12-27 18:30 - Italy Serie B - Sampdoria vs Verona (Fox Soccer Plus HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Premier.League.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Premier League HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Premier%20League%20HD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.3.HD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 3 HD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%203%20HD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TELEMUNDO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (TELEMUNDO)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TELEMUNDO&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.1.EN.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 1 EN FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20EN%20FHD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Golf.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Kansas_City_Chiefs_vs_San_Francisco_49ers.png",[NFL] 2026-12-27 21:25 - NFL - Kansas City Chiefs vs San Francisco 49ers (Sky Sports Golf HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20HD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.1.EN.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Charlotte_Hornets_vs_Miami_Heat.png",[Basketball] 2026-12-27 23:00 - NBA - Charlotte Hornets vs Miami Heat (beIN SPORTS 1 EN FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20EN%20FHD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rigas_Zelli_vs_CB_San_Pablo_Burgos.png",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto HD ES)
-https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet.West.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Philadelphia_Flyers_vs_Chicago_Blackhawks.png",[Hockey] 2026-12-27 20:00 - NHL - Philadelphia Flyers vs Chicago Blackhawks (Sportsnet West FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20West%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Philadelphia_Flyers_vs_Chicago_Blackhawks.png",[Hockey] 2026-12-27 20:00 - NHL - Philadelphia Flyers vs Chicago Blackhawks (ESPN 2 HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Philadelphia_Flyers_vs_Chicago_Blackhawks.png",[Hockey] 2026-12-27 20:00 - NHL - Philadelphia Flyers vs Chicago Blackhawks (Max Sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="SVT2.HD.(B).SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Slovakia_U20_vs_Sweden_U20.png",[Hockey] 2026-12-27 20:30 - World Championship U20 - Slovakia U20 vs Sweden U20 (SVT2 HD (B) SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=SVT2%20HD%20(B)%20SE&code=se&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet.West.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Edmonton_Oilers_vs_Columbus_Blue_Jackets.png",[Hockey] 2026-12-27 23:00 - NHL - Edmonton Oilers vs Columbus Blue Jackets (Sportsnet West FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20West%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Edmonton_Oilers_vs_Columbus_Blue_Jackets.png",[Hockey] 2026-12-27 23:00 - NHL - Edmonton Oilers vs Columbus Blue Jackets (ESPN 2 HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Golf.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Boston_Common_vs_Motor_City.png",[Golf] 2026-12-27 18:00 - TGL - Boston Common vs Motor City (Sky Sports Golf HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20HD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Golf.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Jupiter_Links_vs_Los_Angeles.png",[Golf] 2026-12-27 20:00 - TGL - Jupiter Links vs Los Angeles (Sky Sports Golf HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20HD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Arena.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-27 19:00 - Darts -  vs  (Sky Sports Arena HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Arena%20HD%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Arena.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-27 19:00 - Darts -  vs  (Sky Sports Arena UK)
+#EXTINF:-1 tvg-id="Magenta.Sport.2.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Maritimo_vs_Sporting_Braga.png",[Soccer] 2026-12-28 18:00 - Portugal - Primeira Liga - Marítimo vs Sporting Braga (Magenta Sport 2 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.7.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Maritimo_vs_Sporting_Braga.png",[Soccer] 2026-12-28 18:00 - Portugal - Primeira Liga - Marítimo vs Sporting Braga (Cytavision Sports 7 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%207%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Porto_vs_Nacional.png",[Soccer] 2026-12-28 20:45 - Portugal - Primeira Liga - Porto vs Nacional (MatchTV RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.7.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Porto_vs_Nacional.png",[Soccer] 2026-12-28 20:45 - Portugal - Primeira Liga - Porto vs Nacional (Cytavision Sports 7 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%207%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Porto_vs_Nacional.png",[Soccer] 2026-12-28 20:45 - Portugal - Primeira Liga - Porto vs Nacional (Ziggo Sport FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Detroit_Lions_vs_New_York_Giants.png",[NFL] 2026-12-28 01:15 - NFL - Detroit Lions vs New York Giants (TSN 1 FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="AT&T.SportsNet.Pittsburgh.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Upper_St_Clair_vs_Ringgold.png",[Basketball] 2026-12-27 22:00 - High School Basketball - Upper St. Clair vs Ringgold (AT&T SportsNet Pittsburgh HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=AT%26T%20SportsNet%20Pittsburgh%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.Baloncesto.3.FHD.es" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Charlotte_Hornets_vs_Miami_Heat.png",[Basketball] 2026-12-27 23:00 - NBA - Charlotte Hornets vs Miami Heat (DAZN Baloncesto 3 FHD es)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%20Baloncesto%203%20FHD%20es&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet.One.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Brooklyn_Nets_vs_New_York_Knicks.png",[Basketball] 2026-12-27 23:00 - NBA - Brooklyn Nets vs New York Knicks (Sportsnet One FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20One%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="YES.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Brooklyn_Nets_vs_New_York_Knicks.png",[Basketball] 2026-12-27 23:00 - NBA - Brooklyn Nets vs New York Knicks (YES Network US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=YES%20Network%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet.One.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_Orleans_Pelicans_vs_Toronto_Raptors.png",[Basketball] 2026-12-28 00:30 - NBA - New Orleans Pelicans vs Toronto Raptors (Sportsnet One FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20One%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet.One.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Timberwolves_vs_Denver_Nuggets.png",[Basketball] 2026-12-28 03:30 - NBA - Minnesota Timberwolves vs Denver Nuggets (Sportsnet One FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20One%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.Baloncesto.2.FHD.es" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Timberwolves_vs_Denver_Nuggets.png",[Basketball] 2026-12-28 03:30 - NBA - Minnesota Timberwolves vs Denver Nuggets (DAZN Baloncesto 2 FHD es)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%20Baloncesto%202%20FHD%20es&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV10.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_York_Rangers_vs_St_Louis_Blues.png",[Hockey] 2026-12-27 22:00 - NHL - New York Rangers vs St. Louis Blues (TV10 SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV10%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MatchTV.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Stalnye_Lisy_U20_vs_Tolpar_UFA_U20.png",[Hockey] 2026-12-28 13:30 - Russia MHL - Stalnye Lisy U20 vs Tolpar UFA U20 (MatchTV RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MatchTV%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="FloHockey.75.|.2026.Farjestad.BK.vs.Rogle.BKⓧ.|.Mon.Dec.28.2026.1:00PM.ET" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rogle_vs_Farjestad_BK.png",[Hockey] 2026-12-28 18:00 - Sweden - SHL - Rogle vs Farjestad BK (FloHockey 75 | 2026 Farjestad BK vs Rogle BKⓧ | Mon Dec 28 2026 1:00PM ET)
+https://cdnlivetv.tv/api/v1/channels/player/?name=FloHockey%2075%20%7C%202026%20Farjestad%20BK%20vs%20Rogle%20BK%E2%93%A7%20%7C%20Mon%20Dec%2028%202026%201%3A00PM%20ET&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.3.FHD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Vegas_Golden_Knights_vs_Minnesota_Wild.png",[Hockey] 2026-12-28 19:00 - NHL - Vegas Golden Knights vs Minnesota Wild (ESPN 3 FHD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Canada_U20_vs_Latvia_U20.png",[Hockey] 2026-12-28 23:00 - World Championship U20 - Canada U20 vs Latvia U20 (TSN 1 FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="RDS.(FR).CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Canada_U20_vs_Latvia_U20.png",[Hockey] 2026-12-28 23:00 - World Championship U20 - Canada U20 vs Latvia U20 (RDS (FR) CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20(FR)%20CA&code=ca&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Arena.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-28 19:00 - Darts -  vs  (Sky Sports Arena UK)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Arena%20UK&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Action.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-27 19:00 - Darts -  vs  (Sky Sports Action HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20HD%20UK&code=&user=cdnlivetv&plan=free
