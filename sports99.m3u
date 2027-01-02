@@ -1,7 +1,9 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="TNT.Sports.2.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Newcastle_Jets_vs_Wellington_Phoenix.png",[Soccer] 2027-01-01 06:00 - Australia - A-League Women - Newcastle Jets vs Wellington Phoenix (TNT Sports 2 UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Sport.5.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/canal-sport-5-fhd-pl.webp",[Darts] 2027-01-01 19:00 - Darts -  vs  (Canal+ Sport 5 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%205%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Canal+.Sport.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/canal-sport-2-fhd-pl.webp",[Darts] 2027-01-01 19:00 - Darts -  vs  (Canal+ Sport 2 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Boston_Bruins_vs_Chicago_Blackhawks.png",[Hockey] 2027-01-01 20:00 - USA - NHL - Boston Bruins vs Chicago Blackhawks (V Sport Vinter SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Wild_vs_Pittsburgh_Penguins.png",[Hockey] 2027-01-01 23:00 - USA - NHL - Minnesota Wild vs Pittsburgh Penguins (V Sport Vinter SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Toronto_Maple_Leafs_vs_San_Jose_Sharks.png",[Hockey] 2027-01-02 00:00 - NHL - Toronto Maple Leafs vs San Jose Sharks (V Sport Vinter SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Colorado_Avalanche_vs_Vegas_Golden_Knights.png",[Hockey] 2027-01-02 03:00 - NHL - Colorado Avalanche vs Vegas Golden Knights (V Sport Vinter SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
