@@ -1,9 +1,13 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Boston_Bruins_vs_Chicago_Blackhawks.png",[Hockey] 2027-01-01 20:00 - USA - NHL - Boston Bruins vs Chicago Blackhawks (V Sport Vinter SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Minnesota_Wild_vs_Pittsburgh_Penguins.png",[Hockey] 2027-01-01 23:00 - USA - NHL - Minnesota Wild vs Pittsburgh Penguins (V Sport Vinter SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Toronto_Maple_Leafs_vs_San_Jose_Sharks.png",[Hockey] 2027-01-02 00:00 - NHL - Toronto Maple Leafs vs San Jose Sharks (V Sport Vinter SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="V.Sport.Vinter.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Colorado_Avalanche_vs_Vegas_Golden_Knights.png",[Hockey] 2027-01-02 03:00 - NHL - Colorado Avalanche vs Vegas Golden Knights (V Sport Vinter SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Vinter%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Brentford_vs_Crystal_Palace.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 4 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Liverpool_vs_Coventry_City.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 vs Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 4 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Lorient_vs_Auxerre.png",[Soccer] 2027-01-02 20:00 - France - Ligue 1 - Lorient vs Auxerre (VIP beIN SPORTS 4 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Monaco_vs_Nice.png",[Soccer] 2027-01-02 20:00 - France - Ligue 1 - Monaco vs Nice (VIP beIN SPORTS 4 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Tennis.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Germany_vs_Switzerland.png",[Tennis] 2027-01-02 02:00 - United Cup - Germany vs Switzerland (Sky Sports Tennis UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Tennis%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TyC.Sports.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/argentina/tyc-sports-hd-arg.webp",[Tennis] 2027-01-02 10:00 - Tennis Brisbane -  vs  (TyC Sports HD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TyC%20Sports%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
