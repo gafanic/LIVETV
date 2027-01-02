@@ -1,13 +1,27 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Brentford_vs_Crystal_Palace.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 4 FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Liverpool_vs_Coventry_City.png",[Soccer] 2027-01-02 15:00 - England - Premier League - Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 vs Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 4 FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Lorient_vs_Auxerre.png",[Soccer] 2027-01-02 20:00 - France - Ligue 1 - Lorient vs Auxerre (VIP beIN SPORTS 4 FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Monaco_vs_Nice.png",[Soccer] 2027-01-02 20:00 - France - Ligue 1 - Monaco vs Nice (VIP beIN SPORTS 4 FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Tennis.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Germany_vs_Switzerland.png",[Tennis] 2027-01-02 02:00 - United Cup - Germany vs Switzerland (Sky Sports Tennis UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Tennis%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TyC.Sports.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/argentina/tyc-sports-hd-arg.webp",[Tennis] 2027-01-02 10:00 - Tennis Brisbane -  vs  (TyC Sports HD ARG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TyC%20Sports%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.Deportes.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rayo_Vallecano_vs_Atletico_Madrid.png",[Soccer] 2027-01-02 13:00 - Spain - La Liga - Rayo Vallecano vs Atlético Madrid (ESPN Deportes US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Deportes%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Match.Football.3.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Torino_vs_Venezia.png",[Soccer] 2027-01-02 14:00 - Italy - Serie A - Torino vs Venezia (Match Football 3 RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%203%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.Deportes.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Levante_vs_Valencia.png",[Soccer] 2027-01-02 15:15 - Spain - La Liga - Levante vs Valencia (ESPN Deportes US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Deportes%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.1.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Paphos_vs_AEK_Larnaca.png",[Soccer] 2027-01-02 16:00 - Cyprus - First Division - Paphos vs AEK Larnaca (Cytavision Sports 1 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%201%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ligue.1+.3.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Monaco_vs_Nice.png",[Soccer] 2027-01-02 20:00 - France - Ligue 1 - Monaco vs Nice (Ligue 1+ 3 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%203%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.Deportes.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Espanyol_vs_Barcelona.png",[Soccer] 2027-01-02 20:00 - Spain - La Liga - Espanyol vs Barcelona (ESPN Deportes US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Deportes%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Match.Football.3.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sporting_CP_vs_Santa_Clara.png",[Soccer] 2027-01-02 20:30 - Portugal - Primeira Liga - Sporting CP vs Santa Clara (Match Football 3 RU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%203%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.Deportes.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Oklahoma_vs_Wisconsin.png",[NFL] 2027-01-02 17:00 - NCAAF - Oklahoma vs Wisconsin (ESPN Deportes US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Deportes%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Tennis.Channel.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Belgium_vs_Argentina.png",[Tennis] 2027-01-02 23:30 - United Cup - Belgium vs Argentina (Tennis Channel FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Tennis%20Channel%20FHD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bydgoszcz_W_vs_Mielec_W.png",[Volleyball] 2027-01-02 11:00 - Poland - Orlen Liga Women - Bydgoszcz W vs Mielec W (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Politechnika_Lublin_vs_ZAKSA.png",[Volleyball] 2027-01-02 14:00 - Poland - PlusLiga - Politechnika Lublin vs ZAKSA (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Trefl_Gdansk_vs_Belchatow_Skra.png",[Volleyball] 2027-01-02 17:00 - Poland - PlusLiga - Trefl Gdansk vs Belchatow Skra (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/LKS_Lodz_W_vs_Budowlani_Lodz_W.png",[Volleyball] 2027-01-02 19:30 - Poland - Orlen Liga Women - LKS Lodz W vs Budowlani Lodz W (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
